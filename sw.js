@@ -1,5 +1,5 @@
 // Gym Tatics – service worker. Muda VERSION sempre que alterares ficheiros.
-const VERSION = "gt-v1";
+const VERSION = "gt-v2";
 const FILES = [
 "./",
 "index.html",
