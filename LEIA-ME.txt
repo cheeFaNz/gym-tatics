@@ -1,0 +1,19 @@
+Gym Tatics – como publicar no GitHub Pages
+==========================================
+
+1. No GitHub, cria um repositório novo (ex.: gym-tatics). Tem de ser público para o Pages gratuito.
+2. Envia TODOS os ficheiros desta pasta para a raiz do repositório (index.html tem de ficar na raiz).
+   Pelo site: "Add file" > "Upload files" e arrasta o conteúdo da pasta.
+   O site aceita no máximo 100 ficheiros de cada vez: envia primeiro a pasta img, depois o resto.
+   Ou por linha de comandos, dentro desta pasta:
+     git init && git add . && git commit -m "Gym Tatics v1"
+     git branch -M main
+     git remote add origin https://github.com/<o-teu-user>/gym-tatics.git
+     git push -u origin main
+3. Settings > Pages > Build and deployment > Source: "Deploy from a branch" > Branch: main / (root) > Save.
+4. Espera 1–2 minutos. O endereço fica: https://<o-teu-user>.github.io/gym-tatics/
+5. No Android, abre esse endereço no Chrome > botão "Instalar a app" (ou menu ⋮ > Instalar app).
+6. Para trazer os dados da página do Claude: lá, Backup > Exportar texto. Na app, Backup > cola > Importar texto.
+
+Atualizações: quando mudares ficheiros, altera também a linha  const VERSION = "gt-v1";  no sw.js
+(ex.: "gt-v2"). A app mostra "Nova versão disponível" e atualiza com um toque.
