@@ -1,5 +1,5 @@
 // Gym Tatics – service worker. Muda VERSION sempre que alterares ficheiros.
-const VERSION = "gt-v2";
+const VERSION = "gt-v3";
 const FILES = [
 "./",
 "index.html",
@@ -11,6 +11,10 @@ const FILES = [
 "img/Barbell_Glute_Bridge/1.jpg",
 "img/Barbell_Hip_Thrust/0.jpg",
 "img/Barbell_Hip_Thrust/1.jpg",
+"img/Bent_Over_Two-Dumbbell_Row/0.jpg",
+"img/Bent_Over_Two-Dumbbell_Row/1.jpg",
+"img/Butt_Lift_Bridge/0.jpg",
+"img/Butt_Lift_Bridge/1.jpg",
 "img/Cable_Hammer_Curls_-_Rope_Attachment/0.jpg",
 "img/Cable_Hammer_Curls_-_Rope_Attachment/1.jpg",
 "img/Cable_Rope_Overhead_Triceps_Extension/0.jpg",
@@ -25,8 +29,14 @@ const FILES = [
 "img/Concentration_Curls/1.jpg",
 "img/Dead_Bug/0.jpg",
 "img/Dead_Bug/1.jpg",
+"img/Drag_Curl/0.jpg",
+"img/Drag_Curl/1.jpg",
 "img/Dumbbell_Alternate_Bicep_Curl/0.jpg",
 "img/Dumbbell_Alternate_Bicep_Curl/1.jpg",
+"img/Dumbbell_Bench_Press/0.jpg",
+"img/Dumbbell_Bench_Press/1.jpg",
+"img/Dumbbell_Lunges/0.jpg",
+"img/Dumbbell_Lunges/1.jpg",
 "img/Dumbbell_Lying_Rear_Lateral_Raise/0.jpg",
 "img/Dumbbell_Lying_Rear_Lateral_Raise/1.jpg",
 "img/Dumbbell_Rear_Lunge/0.jpg",
@@ -35,6 +45,8 @@ const FILES = [
 "img/Dumbbell_Shoulder_Press/1.jpg",
 "img/Dumbbell_Step_Ups/0.jpg",
 "img/Dumbbell_Step_Ups/1.jpg",
+"img/EZ-Bar_Curl/0.jpg",
+"img/EZ-Bar_Curl/1.jpg",
 "img/Face_Pull/0.jpg",
 "img/Face_Pull/1.jpg",
 "img/Glute_Kickback/0.jpg",
@@ -75,6 +87,8 @@ const FILES = [
 "img/One_Arm_Lat_Pulldown/1.jpg",
 "img/Plank/0.jpg",
 "img/Plank/1.jpg",
+"img/Plie_Dumbbell_Squat/0.jpg",
+"img/Plie_Dumbbell_Squat/1.jpg",
 "img/Pull_Through/0.jpg",
 "img/Pull_Through/1.jpg",
 "img/Reverse_Machine_Flyes/0.jpg",
@@ -97,6 +111,8 @@ const FILES = [
 "img/Side_Leg_Raises/1.jpg",
 "img/Single_Leg_Glute_Bridge/0.jpg",
 "img/Single_Leg_Glute_Bridge/1.jpg",
+"img/Spider_Curl/0.jpg",
+"img/Spider_Curl/1.jpg",
 "img/Split_Squat_with_Dumbbells/0.jpg",
 "img/Split_Squat_with_Dumbbells/1.jpg",
 "img/Standing_Calf_Raises/0.jpg",
@@ -106,7 +122,11 @@ const FILES = [
 "img/Thigh_Abductor/0.jpg",
 "img/Thigh_Abductor/1.jpg",
 "img/Triceps_Pushdown/0.jpg",
-"img/Triceps_Pushdown/1.jpg"
+"img/Triceps_Pushdown/1.jpg",
+"img/Triceps_Pushdown_-_Rope_Attachment/0.jpg",
+"img/Triceps_Pushdown_-_Rope_Attachment/1.jpg",
+"img/Zottman_Curl/0.jpg",
+"img/Zottman_Curl/1.jpg"
 ];
 self.addEventListener("install", e => {
   e.waitUntil(caches.open(VERSION).then(c => c.addAll(FILES)));
