@@ -1,5 +1,5 @@
 // Gym Tatics – service worker. Muda VERSION sempre que alterares ficheiros.
-const VERSION = "gt-v3";
+const VERSION = "gt-v4";
 const FILES = [
 "./",
 "index.html",
@@ -85,6 +85,8 @@ const FILES = [
 "img/One_Arm_Dumbbell_Preacher_Curl/1.jpg",
 "img/One_Arm_Lat_Pulldown/0.jpg",
 "img/One_Arm_Lat_Pulldown/1.jpg",
+"img/Overhead_Cable_Curl/0.jpg",
+"img/Overhead_Cable_Curl/1.jpg",
 "img/Plank/0.jpg",
 "img/Plank/1.jpg",
 "img/Plie_Dumbbell_Squat/0.jpg",
